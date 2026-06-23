@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3E5F5"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back"
+            android:background="#9C27B0"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Period Tracker"
+            android:textSize="24sp"
+            android:textColor="#9C27B0"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Last Period Date:"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etPeriodDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="YYYY-MM-DD"
+            android:padding="15dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tvNextPeriod"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Next period: Not calculated"
+            android:textSize="18sp"
+            android:textColor="#E91E63"
+            android:textStyle="bold"
+            android:padding="15dp"
+            android:background="#FFEBEE"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/tvCycleDay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cycle day: Unknown"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:padding="15dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Period Date"
+            android:textSize="18sp"
+            android:background="#E91E63"
+            android:textColor="#FFFFFF"
+            android:padding="15dp" />
+
+    </LinearLayout>
+</ScrollView>
